@@ -144,6 +144,8 @@ Below is a detailed, end-to-end walk-through, reconstructing a 3D model from ori
 
 ```make```
 
+Note: You can cleanup the compile files by ```make cleanup```
+
 #### 3: Run! 
 
 ```./pointsTransfer <input-point-cloud> <input-triangular-mesh>```

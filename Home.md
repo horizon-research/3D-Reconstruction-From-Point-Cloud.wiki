@@ -1,5 +1,14 @@
 Below is a detailed, end-to-end walk-through, reconstructing a 3D model from original point clouds and importing the model to Unity for VR rendering. It consists of four steps.
 
+## Contents
+[1. Reconstruct Mesh from Point Cloud](#1-reconstruct-mesh-from-point-cloud)
+
+[2. Color Transfer](#2-color-transfer)
+
+[3. Prepare for use in Unity using Blender](#3-prepare-for-use-in-unity-using-blender-open-source-last-updated-for-v279b-using-defualt-layout)
+
+[4. Import to Unity](#4-import-to-unity-free-personal-use-last-updated-for-v201841f1)
+
 ## 1. Reconstruct Mesh from Point Cloud 
 
 ### Option 1: MeshLab (Open source. Last updated for v2016.12)
@@ -34,7 +43,7 @@ Below is a detailed, end-to-end walk-through, reconstructing a 3D model from ori
 
 5. Goto ```File -> Export -> Export Model...```, uncheck *Binary Encoding* and click *OK*
 
-## Color Transfer
+## 2. Color Transfer
 
 ### Option 1: Color transfer from high resolution mesh using Blender (Open Source. Last updated for v2.79b, using defualt layout)
 
